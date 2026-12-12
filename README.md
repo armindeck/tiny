@@ -2,7 +2,7 @@
 
 Bienvenido a **Tiny**, un sistema web optimizado para la gestión y administración de contenido pequeño.  
 
-![Tiny - Página web de Blogs](https://dbproject.rf.gd/assets/img/min-daam.png)
+![Tiny - Página web de Blogs](./assets/img/thumbnail.png)
 
 ## 📌 Descripción  
 Página web para Blogs, Panel administrativo avanzado con muchas funciones para la personalización de la página, extensiones y muchas otras cosas.  
