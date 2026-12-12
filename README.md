@@ -30,6 +30,48 @@ Consulta el archivo [`LICENSE`](./LICENSE) para conocer los términos de uso y r
 Este proyecto utiliza [PHP Markdown Lib](https://github.com/michelf/php-markdown)
 (c) 2004–2022 Michel Fortin — Licencia BSD (basada en Markdown por John Gruber).
 
+## 📝 Estado del proyecto
+
+### ✅ Terminadas
+
+- [x] Home (versión inicial)
+- [x] Estructura inicial del router
+- [x] Renderizado de contenido Markdown
+- [x] Selector de tema claro/oscuro
+- [x] Selector de idioma (español, inglés y japonés)
+- [x] Etiquetas SEO básicas
+
+### ⏳ Por hacer
+
+- [ ] Guardar el modo claro/oscuro en el almacenamiento del navegador
+- [ ] Guardar el idioma español/inglés en el almacenamiento del navegador
+- [ ] Blog y navegación de publicaciones
+- [ ] Profile
+  - [ ] Settings
+  - [ ] Update
+  - [ ] Mostrar/generar PIN de recuperación
+  - [ ] Cambiar contraseña
+  - [ ] Cambiar avatar
+  - [ ] Eliminar cuenta
+- [ ] Admin
+  - [ ] Publicar y editar Blog/Posts
+  - [ ] Comments
+  - [ ] Users
+  - [ ] Upload images
+  - [ ] Ads
+  - [ ] Scripts
+  - [ ] Settings
+  - [ ] Template
+  - [ ] Explorer/Editor
+  - [ ] Updates
+  - [ ] About
+- [ ] Login
+- [ ] Register
+- [ ] Forgot password
+- [ ] Search
+- [ ] Sistema de Comments
+- [ ] Sistema de Reactions
+
 ## 🌐 Información adicional  
 🔗 Página oficial: [dbproject.rf.gd](https://dbproject.rf.gd)  
 📧 Contacto: Armin Deck  
