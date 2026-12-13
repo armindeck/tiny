@@ -25,5 +25,19 @@
   "links": {"es": "Enlaces", "en": "Links", "ja": "リンク"},
   "announcements": {"es": "Anuncios", "en": "Announcements", "ja": "お知らせ"},
   "follow_us": {"es": "Siguenos", "en": "Follow us", "ja": "私たちに従ってください"},
-  "published_on": {"es": "Publicado el", "en": "Published on", "ja": "公開日"}
+  "published_on": {"es": "Publicado el", "en": "Published on", "ja": "公開日"},
+  "post": {"es": "Publicación", "en": "Post", "ja": "投稿"},
+  "page": {"es": "Página", "en": "Page", "ja": "ページ"},
+  "posts": {"es": "Publicaciones", "en": "Posts", "ja": "投稿"},
+  "pages": {"es": "Páginas", "en": "Pages", "ja": "ページ"},
+  "comments": {"es": "Comentarios", "en": "Comments", "ja": "コメント"},
+  "users": {"es": "Usuarios", "en": "Users", "ja": "ユーザー"},
+  "upload": {"es": "Subir", "en": "Upload", "ja": "アップロード"},
+  "ads": {"es": "Anuncios", "en": "Ads", "ja": "広告"},
+  "template": {"es": "Plantilla", "en": "Template", "ja": "テンプレート"},
+  "explorer": {"es": "Explorador", "en": "Explorer", "ja": "エクスプローラー"},
+  "contact": {"es": "Contacto", "en": "Contact", "ja": "お問い合わせ"},
+  "search": {"es": "Buscar", "en": "Search", "ja": "検索"},
+  "search_results": {"es": "Resultados de búsqueda", "en": "Search results", "ja": "検索結果"},
+  "no_results": {"es": "No se encontraron resultados", "en": "No results found", "ja": "結果が見つかりませんでした"}
 }
