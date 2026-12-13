@@ -12,7 +12,9 @@ switch($slug){
     echo view("auth", $data);
     break;
   case 'admin':
-    $style = file_get_contents(dirIni("/assets/css/tiny-admin.css")) ?? '';
+    $data["sc"] = secureString($_GET['sc'] ?? 'dashboard');
+    $data["type"] = secureString($_GET['type'] ?? '');
+    $data["id"] = secureString($_GET['id'] ?? '');
     echo view("admin", $data);
     break;
   default:
