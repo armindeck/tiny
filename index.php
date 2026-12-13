@@ -28,7 +28,7 @@ $lang_data = $translate->getAll();
 $posts = readJson("posts");
 $users = readJson("users");
 
-$style = str_replace("{{ base_url }}", $base_url, file_get_contents(dirIni("/assets/css/tiny.css")) ?? '');
+$style = str_replace("{{ base_url }}", $base_url, file_get_contents(dirIni("/assets/css/tiny" . ($slug == "admin" ? "-admin" : "") . ".css")) ?? '');
 $theme = secureString($_GET['theme'] ?? 'light');
 $theme_alternative = $theme === "light" ? "dark" : "light";
 $theme_icon = $theme === "light" ? "🌑" : "🌕";
