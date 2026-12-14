@@ -5,6 +5,7 @@
   "account": {"es": "Cuenta", "en": "Account", "ja": "アカウント"},
   "theme": {"es": "Tema", "en": "Theme", "ja": "テーマ"},
   "themes": {"es": "Temas", "en": "Themes", "ja": "テーマ"},
+  "fonts": {"es": "Fuentes", "en": "Fonts", "ja": "フォント"},
   "light": {"es": "Claro", "en": "Light", "ja": "ライトモード"},
   "dark": {"es": "Oscuro", "en": "Dark", "ja": "ダークモード"},
   "language": {"es": "Idioma", "en": "Language", "ja": "言語"},
@@ -29,6 +30,9 @@
   "post": {"es": "Publicación", "en": "Post", "ja": "投稿"},
   "page": {"es": "Página", "en": "Page", "ja": "ページ"},
   "posts": {"es": "Publicaciones", "en": "Posts", "ja": "投稿"},
+  "no_posts": {"es": "Todavía no hay publicaciones.", "en": "There are no posts yet.", "ja": "投稿はまだありません。"},
+  "read_post": {"es": "Leer publicación", "en": "Read post", "ja": "記事を読む"},
+  "back_to_blog": {"es": "Volver al blog", "en": "Back to Blog", "ja": "ブログに戻る"},
   "pages": {"es": "Páginas", "en": "Pages", "ja": "ページ"},
   "comments": {"es": "Comentarios", "en": "Comments", "ja": "コメント"},
   "users": {"es": "Usuarios", "en": "Users", "ja": "ユーザー"},
@@ -39,5 +43,8 @@
   "contact": {"es": "Contacto", "en": "Contact", "ja": "お問い合わせ"},
   "search": {"es": "Buscar", "en": "Search", "ja": "検索"},
   "search_results": {"es": "Resultados de búsqueda", "en": "Search results", "ja": "検索結果"},
-  "no_results": {"es": "No se encontraron resultados", "en": "No results found", "ja": "結果が見つかりませんでした"}
+  "no_results": {"es": "No se encontraron resultados", "en": "No results found", "ja": "結果が見つかりませんでした"},
+  "page_not_found": {"es": "La página que estás buscando no existe", "en": "The page you are looking for does not exist", "ja": "お探しのページは存在しません"},
+  "error_page_message": {"es": "Es posible que la dirección haya cambiado o no esté disponible.", "en": "The address may have changed or is no longer available.", "ja": "ページのアドレスが変更されたか、利用できなくなった可能性があります。"},
+  "return_to_home": {"es": "Volver al inicio", "en": "Return to Home", "ja": "ホームに戻る"}
 }
