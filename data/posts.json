@@ -1,12 +1,59 @@
 [
   {
     "id_post": 0,
-    "slug": "/home",
+    "slug": "home",
     "type": "page",
-    "title": "Wellcome",
-    "content": "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quisquam facilis quas, nulla minus deserunt laboriosam. Nulla rem sint officia nihil. Illum, at. Atque, commodi! Soluta similique quia autem commodi quos.  \n\nLorem, ipsum dolor sit amet consectetur adipisicing elit. Maxime necessitatibus accusantium voluptate ipsam. Nobis adipisci perferendis molestiae praesentium minus at pariatur et placeat hic libero ex, quis laudantium quisquam quibusdam.  \nLorem ipsum, dolor sit amet consectetur adipisicing elit. Accusamus dolore ipsum dolorem est, nemo ipsam? Animi eum aspernatur corrupti numquam repellendus aut adipisci qui repudiandae, id doloribus dolorem nihil vero.\n\n## Ipsum dolor sit amet consectetur\n\nLorem ipsum dolor sit amet, consectetur adipisicing elit. Minima suscipit dicta ipsa quam officiis accusantium quisquam alias saepe assumenda ea? Dolore, laboriosam. Fugiat aliquid, recusandae doloribus magnam molestias nulla nesciunt?\nLorem ipsum dolor, sit amet consectetur adipisicing elit. Quam perspiciatis, repudiandae minima eius earum omnis reiciendis dolores illum voluptatum? Perspiciatis consequatur blanditiis nam hic aliquid quod sunt amet quisquam quibusdam.  \n\n- lorem 1  \n- lorem 2  \n- lorem 3  \n- lorem 4  \n\nLorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt deserunt odit quidem quod architecto eum, eos odio aperiam temporibus doloremque reiciendis [nesciunt](\/home) saepe eveniet, expedita voluptatibus molestias debitis, ab eligendi.",
+    "title": "Bienvenido a Tiny",
+    "fragment": "Un espacio sencillo para compartir ideas, aprender y descubrir nuevas publicaciones.",
+    "tags": "Tiny, comunidad, proyecto",
+    "content": "Tiny es un pequeño espacio para publicar ideas y recursos sobre tecnología, diseño y escritura.\n\nExplora las publicaciones recientes desde aquí o visita la página **Acerca de Tiny** para conocer más sobre el proyecto.",
+    "template": "page",
+    "image": "assets\/img\/thumbnail.png"
+  },
+  {
+    "id_post": 1,
+    "slug": "blog/tu-primera-publicacion",
+    "type": "post",
+    "title": "Tu primera publicación en Tiny",
+    "fragment": "Una guía breve para planear y publicar una entrada clara y útil.",
+    "tags": "Tiny, blog, escritura",
+    "content": "Publicar una buena entrada empieza con una idea concreta. Elige un tema que puedas explicar con claridad y piensa qué te gustaría que el lector se llevara al terminar.\n\n## Una estructura sencilla\n\n1. Presenta el tema en pocas líneas.\n2. Desarrolla una idea principal por sección.\n3. Cierra con una conclusión o una pregunta para el lector.\n\nNo hace falta escribir mucho: una explicación útil y bien organizada vale más que llenar la página.",
     "template": "blog",
-    "image": "assets\/img\/thumbnail.png",
-    "date_published": "2026-10-03"
+    "image": "assets/img/post-first-publication.svg",
+    "date_published": "2026-12-12"
+  },
+  {
+    "id_post": 2,
+    "slug": "blog/personaliza-tu-espacio",
+    "type": "post",
+    "title": "Personaliza tu espacio de trabajo",
+    "fragment": "Algunos ajustes pequeños pueden hacer que una página sea más cómoda y personal.",
+    "tags": "diseño, temas, personalización",
+    "content": "La apariencia de un sitio también forma parte de la experiencia. Un tema con buen contraste ayuda a leer, mientras que una fuente cómoda hace más agradable pasar tiempo en la página.\n\nPrueba los temas disponibles y elige una tipografía que se adapte al contenido. Si una combinación distrae o dificulta la lectura, simplificar suele ser la mejor solución.\n\n> Lo importante es que el diseño acompañe al contenido, no que compita con él.",
+    "template": "blog",
+    "image": "assets/img/post-personalize-workspace.svg",
+    "date_published": "2026-12-09"
+  },
+  {
+    "id_post": 3,
+    "slug": "blog/markdown-para-tus-entradas",
+    "type": "post",
+    "title": "Markdown básico para tus entradas",
+    "fragment": "Usa títulos, listas y enlaces para organizar tus publicaciones sin complicaciones.",
+    "tags": "Markdown, escritura, guía",
+    "content": "Markdown permite dar formato al texto usando una sintaxis sencilla. Por ejemplo, comienza una línea con `##` para crear un subtítulo y usa guiones para formar una lista.\n\n### Una lista rápida\n\n- Divide el texto en partes fáciles de recorrer.\n- Usa enlaces cuando quieras ampliar una idea.\n- Mantén los párrafos breves para facilitar la lectura.\n\nCon unos pocos recursos puedes hacer que una publicación sea más clara sin perder tiempo en el formato.",
+    "template": "blog",
+    "image": "assets/img/post-markdown-basics.svg",
+    "date_published": "2026-12-06"
+  },
+  {
+    "id_post": 4,
+    "slug": "about",
+    "type": "page",
+    "title": "Acerca de Tiny",
+    "fragment": "Tiny es un proyecto personal para compartir ideas, guías y experimentos.",
+    "tags": "Tiny, acerca de, proyecto",
+    "content": "## Un espacio para compartir\n\nTiny reúne publicaciones breves sobre tecnología, diseño y escritura. La idea es mantener el contenido claro, útil y fácil de explorar.\n\n## Qué encontrarás\n\n- Guías y notas para aprender algo nuevo.\n- Ideas sobre diseño y personalización web.\n- Pequeños experimentos y recursos para crear.\n\nGracias por visitar Tiny y leer sus publicaciones.",
+    "template": "page"
   }
 ]
