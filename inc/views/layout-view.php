@@ -6,7 +6,7 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title><?= secureString(($post["title"] ?? "") . ' — ' . ($page_name ?? 'Tiny')) ?></title>
+  <title><?= secureString((($slug ?? 'home') === 'blog' ? $translate->t('blog') : ($post["title"] ?? "")) . ' — ' . ($page_name ?? 'Tiny')) ?></title>
 	<link rel="preload" href="<?= $base_url ?? "./" ?>assets/img/favicon.png" as="image">
 	<link rel="icon" type="image/png" href="<?= $base_url ?? "./" ?>assets/img/favicon.png" sizes="128x128">
 	<meta name="description" content="<?= secureString($post["fragment"] ?? "") ?>" />
@@ -15,13 +15,16 @@
 	<meta property="og:url" content="<?= $url ?? "" ?>">
 	<link rel="canonical" href="<?= $url ?? "" ?>">
 	<meta property="og:image" content="<?= ($base_url ?? "./") . secureString($post["image"] ?? "") ?>" />
-	<meta property="og:type" content="website">
+	<meta property="og:type" content="<?= ($content_view ?? '') === 'entry' ? 'article' : 'website' ?>">
 	<meta property="og:site_name" content="<?= $page_name ?? "" ?>" />
 	<meta name="twitter:card" content="summary_large_image">
 	<meta name="twitter:title" content="<?= secureString($post["title"] ?? "") ?>">
 	<meta name="twitter:description" content="<?= secureString($post["fragment"] ?? "") ?>">
 	<meta name="twitter:image" content="<?= ($base_url ?? "./") . secureString($post["image"] ?? "") ?>">
 	<meta name="keywords" content="<?= secureString($post["tags"] ?? "") . ", " . ($page_name ?? "") . ", " . ($page_link ?? "") ?>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Orbitron:wght@400;500;700&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
   <style type="text/css">
     <?= $style ?? '' ?>
   </style>
@@ -29,16 +32,17 @@
   <link rel="preload" href="<?= $base_url ?? "./" ?>assets/fonts/JetBrainsMono-Bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="<?= $base_url ?? "./" ?>assets/fonts/JetBrainsMono-Italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="<?= $base_url ?? "./" ?>assets/fonts/JetBrainsMono-MediumItalic.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="<?= $base_url ?? './' ?>assets/js/app.js" defer></script>
 </head>
 
-<body data-theme="<?= $theme ?? 'light' ?>">
+<body data-theme="<?= $theme ?? 'obsidian' ?>">
   <input type="checkbox" class="check-container-nav" id="check-container-nav" hidden>
   <header class="header">
     <div class="">
       <a class="a-label-check-container-nav">
         <label for="check-container-nav" class="label-check-container-nav"></label>
       </a>
-      <a href="?theme=<?= $theme_alternative ?? 'dark' ?>" title="<?= $translate->t('switch_theme') ?>"><?= $theme_icon ?? '🌑🌕' ?></a>
+      <a data-theme-toggle href="?theme=<?= $theme_alternative ?? 'dark' ?>" title="<?= $translate->t('switch_theme') ?>"><?= $theme_icon ?? '🌑🌕' ?></a>
     </div>
     <div class="">
       <a href="<?= $base_url ?? './' ?>">⚡ <?= $page_name ?? 'Tiny' ?></a>
@@ -67,14 +71,27 @@
         </ul>
         <strong>🌐 <?= $translate->t('languages') ?></strong>
         <ul>
-          <li><a href="?lang=en">🗣️ <?= $translate->t('english') ?></a></li>
-          <li><a href="?lang=es">🗣️ <?= $translate->t('spanish') ?></a></li>
-          <li><a href="?lang=ja">🗣️ <?= $translate->t('japanese') ?></a></li>
+          <li><a data-language-option="en" href="?lang=en">🗣️ <?= $translate->t('english') ?></a></li>
+          <li><a data-language-option="es" href="?lang=es">🗣️ <?= $translate->t('spanish') ?></a></li>
+          <li><a data-language-option="ja" href="?lang=ja">🗣️ <?= $translate->t('japanese') ?></a></li>
         </ul>
         <strong>🎨 <?= $translate->t('themes') ?></strong>
         <ul>
-          <li><a href="?theme=light">🌕 <?= $translate->t('light') ?></a></li>
-          <li><a href="?theme=dark">🌑 <?= $translate->t('dark') ?></a></li>
+          <li><a data-theme-option="light" href="?theme=light">🌕 <?= $translate->t('light') ?></a></li>
+          <li><a data-theme-option="dark" href="?theme=dark">🌑 <?= $translate->t('dark') ?></a></li>
+          <li><a data-theme-option="obsidian" href="?theme=obsidian">⚫ Obsidian</a></li>
+          <li><a data-theme-option="matrix" href="?theme=matrix">🟢 Matrix</a></li>
+          <li><a data-theme-option="cyberpunk" href="?theme=cyberpunk">⚡ Cyberpunk</a></li>
+          <li><a data-theme-option="pink" href="?theme=pink">🌸 Pink</a></li>
+          <li><a data-theme-option="fuchsia" href="?theme=fuchsia">💗 Fuchsia</a></li>
+        </ul>
+        <strong>🔤 <?= $translate->t('fonts') ?></strong>
+        <ul>
+          <li><a data-font-option="jetbrains" href="#font-jetbrains">🔸 JetBrains Mono</a></li>
+          <li><a data-font-option="pixel" href="#font-pixel">🔹 Press Start 2P · Pixel Art</a></li>
+          <li><a data-font-option="matrix" href="#font-matrix">🔸 VT323 · Matrix</a></li>
+          <li><a data-font-option="cyberpunk" href="#font-cyberpunk">🔹 Orbitron · Cyberpunk</a></li>
+          <li><a data-font-option="fira" href="#font-fira">🔸 Fira Code</a></li>
         </ul>
         <strong>🔗 <?= $translate->t('links') ?></strong>
         <ul>
@@ -85,17 +102,7 @@
       </div>
     </nav>
     <div class="container-content">
-      <?php if (($post["template"] ?? "") == "blog"): ?>
-        <div class="container-blog">
-          <div class="container-blog--thumbnail">
-            <img src="<?= ($base_url ?? "./") . secureString($post["image"] ?? "") ?>" alt="<?= secureString($post["title"] ?? "") ?>" title="<?= secureString($post["title"] ?? "") ?>" loading="lazy">
-          </div>
-          <h1><?= secureString($post["title"] ?? "") ?></h1>
-          <?= michelf\MarkdownExtra::defaultTransform(secureString($post["content"] ?? "")) ?>
-          <hr>
-          <small><i><?= $translate->t("published_on") ?>: <?= secureString($post["date_published"] ?? "") ?></i></small>
-        </div>
-      <?php endif; ?>
+      <?= view($content_view ?? "posts", $data) ?>
     </div>
     <aside class="aside">
       <div class="aside-content">
